@@ -1,0 +1,100 @@
+:root[data-theme="dark"]{--bg:#0f1014;--panel:#171922;--text:#e8e8ee;--muted:#9aa0b0;--link:#8ab4ff;--line:#2a2d3a;--accent:#8ab4ff;--glow1:rgba(138,180,255,.10);--glow2:rgba(217,164,65,.08)}
+:root[data-theme="light"]{--bg:#fbfaf7;--panel:#ffffff;--text:#1d2433;--muted:#667085;--link:#1f5fbf;--line:#e3e5ea;--accent:#2a5d8f;--glow1:rgba(42,93,143,.08);--glow2:rgba(217,164,65,.12)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:15px}
+a{color:var(--link)}
+h1,h2,h3{line-height:1.25}
+h2{font-size:20px;margin:0 0 14px}
+h3{font-size:16px;margin:26px 0 8px}
+
+/* ---------- top navigation ---------- */
+#nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1100px;margin:auto;display:flex;flex-wrap:wrap;gap:4px 18px;padding:12px 20px;align-items:center;justify-content:center}
+.nav-inner a,.more-btn{color:var(--text);text-decoration:none;font-size:14px;background:none;border:0;cursor:pointer;font-family:inherit;padding:0}
+.nav-inner a:hover,.more-btn:hover{color:var(--accent)}
+.nav-inner a.active{font-weight:700;color:var(--accent)}
+.more{position:relative}
+.menu{display:none;position:absolute;right:0;top:30px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px;min-width:150px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.more.open .menu{display:block}
+.menu a{display:block;padding:6px 10px;border-radius:6px}
+.menu a:hover{background:var(--line)}
+
+/* ---------- sidebar + content pages ---------- */
+.layout{max-width:1100px;margin:30px auto 60px;padding:0 20px;display:grid;grid-template-columns:220px 1fr;gap:40px}
+#sidebar{position:sticky;top:70px;align-self:start}
+.avatar{width:150px;height:150px;border-radius:50%;object-fit:cover;border:2px solid var(--text);padding:3px;background:var(--bg);display:block}
+.side-name{font-size:20px;font-weight:700;margin:14px 0 4px}
+.side-title{font-size:13px;color:var(--muted);margin:0 0 12px}
+.side-links{list-style:none;padding:0;margin:0;font-size:14px}
+.side-links li{margin:6px 0}
+.side-links a{text-decoration:none}
+.side-links a:hover{text-decoration:underline}
+main{min-width:0}
+main p{margin:0 0 14px}
+main ul{padding-left:22px}
+main li{margin-bottom:6px}
+blockquote{margin:16px 0;padding:6px 14px;border-left:3px solid #d9a441;color:var(--muted);font-style:italic}
+.note{font-size:13px;color:var(--muted);border:1px dashed var(--line);border-radius:8px;padding:8px 12px;margin-bottom:22px}
+.year{font-weight:700;margin:22px 0 6px}
+.news-date{color:var(--muted);font-size:13px;margin-right:8px}
+
+/* ---------- timelines (Education, Experience, Industry) ---------- */
+.timeline{margin:6px 0 30px}
+.tl-item{display:flex;gap:16px;position:relative;padding-bottom:28px}
+.tl-item:not(:last-child)::before{content:"";position:absolute;left:23px;top:54px;bottom:2px;width:2px;background:var(--line)}
+.tl-logo{flex:0 0 48px;height:48px;border-radius:9px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:24px;overflow:hidden}
+.tl-logo img{width:100%;height:100%;object-fit:contain}
+.tl-date{font-weight:700;font-size:14px}
+.tl-title{font-weight:600}
+.tl-desc{color:var(--muted);font-size:14px}
+.tl-org{font-weight:700;font-size:14px}
+
+/* ---------- gallery / videos ---------- */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.gallery .ph{aspect-ratio:1;background:var(--panel);border:1px dashed var(--line);border-radius:10px;display:grid;place-items:center;color:var(--muted);font-size:13px;text-align:center;padding:8px}
+.gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.video{aspect-ratio:16/9;width:100%;border:0;border-radius:10px;margin-bottom:16px}
+
+/* ---------- home page ---------- */
+body.home{background:
+  radial-gradient(900px 500px at 12% 18%,var(--glow1),transparent 60%),
+  radial-gradient(800px 500px at 90% 80%,var(--glow2),transparent 60%),
+  var(--bg)}
+.hero{min-height:calc(100vh - 50px);display:flex;flex-direction:column;align-items:center;padding:48px 20px 40px;text-align:center}
+.where{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+.bigclock{font-size:clamp(44px,10vw,104px);font-weight:800;letter-spacing:-2px;line-height:1.1;color:var(--accent);margin:6px 0}
+.bigdate{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.world{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;margin:26px 0 34px}
+.wc{width:92px;font-size:11px;color:var(--muted)}
+.wc .city{text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
+.analog{width:64px;height:64px}
+.analog .face{fill:var(--panel);stroke:var(--line);stroke-width:2}
+.analog .tick{stroke:var(--muted);stroke-width:1.5}
+.analog .hh,.analog .mh{stroke:var(--text);stroke-linecap:round}
+.analog .hh{stroke-width:3.2}
+.analog .mh{stroke-width:2.2}
+.analog .sh{stroke:#d9a441;stroke-width:1}
+.analog .pin{fill:var(--text)}
+.card{max-width:400px;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px 24px;box-shadow:0 10px 40px rgba(0,0,0,.18)}
+.card .avatar{margin:0 auto 12px;width:84px;height:84px}
+.card h1{font-size:26px;margin:6px 0}
+.card .role{font-size:13px;font-weight:600;color:var(--accent)}
+.card .bio{margin:12px 0 6px}
+.card .quote{font-style:italic;font-size:13px;color:var(--muted);margin:0 0 16px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.btn{display:inline-block;padding:7px 16px;border-radius:999px;border:1px solid var(--accent);text-decoration:none;font-size:13px;font-weight:600;color:var(--accent)}
+.btn.solid{background:var(--accent);color:var(--bg)}
+.btn:hover{opacity:.85}
+.updated{margin-top:16px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.connect{margin-top:30px;font-size:13px;color:var(--muted)}
+
+/* ---------- theme button ---------- */
+.theme-btn{position:fixed;right:18px;bottom:18px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer;font-size:18px;z-index:30}
+
+@media(max-width:760px){
+  .layout{grid-template-columns:1fr;gap:24px}
+  #sidebar{position:static;text-align:center}
+  .avatar{margin:auto}
+  .side-links{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:center}
+}
