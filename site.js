@@ -35,7 +35,6 @@ const NAV = [
   ["home", "Homepage", "index.html"],
   ["about", "About", "about.html"],
   ["news", "News", "news.html"],
-  ["publications", "Publications", "publications.html"],
   ["education", "Education", "education.html"],
   ["experience", "Experience", "experience.html"],
   ["honors", "Honors", "honors.html"],
@@ -72,6 +71,7 @@ function navHTML(page) {
     `<a href="${href}"${key === page ? ' class="active"' : ""}>${esc(label)}</a>`;
   const moreActive = MORE.some(m => m[0] === page);
   return `<div class="nav-inner">
+    <a class="brand" href="index.html">${esc(SITE.name)}</a>
     ${NAV.map(a).join("")}
     <a href="${esc(SITE.cv)}">CV</a>
     <div class="more">
@@ -81,22 +81,29 @@ function navHTML(page) {
   </div>`;
 }
 
-function linkList() {
-  const items = [];
-  if (SITE.email) items.push(`<li>✉️ <a href="mailto:${esc(SITE.email)}">Email</a></li>`);
-  SITE.links.filter(l => l.url).forEach(l =>
-    items.push(`<li>${l.icon} <a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`));
-  return items.join("");
-}
+const ORDER = NAV.concat(MORE).map(x => x[0]);
 
-function sideHTML() {
-  return `<img class="avatar" src="${esc(SITE.photo)}" alt="Photo of ${esc(SITE.name)}">
-    <div class="side-name">${esc(SITE.name)}</div>
-    <p class="side-title">${esc(SITE.title)}<br>${esc(SITE.affiliation)}</p>
-    <ul class="side-links">
-      <li>📍 ${esc(SITE.location)}</li>
-      ${linkList()}
-    </ul>`;
+/* Big banner at the top of every inner page: a landscape (different on each page),
+   with your large photo overlapping it, plus your name and link chips. */
+function bannerHTML(page) {
+  const i = Math.max(0, ORDER.indexOf(page));
+  const art = (Array.isArray(SITE.photos) && SITE.photos.length)
+    ? `<img src="${esc(SITE.photos[i % SITE.photos.length].file)}" alt="">`
+    : SCENES[i % SCENES.length].svg();
+  const chips = (SITE.email ? [`<a class="chip" href="mailto:${esc(SITE.email)}">✉️ Email</a>`] : [])
+    .concat(SITE.links.filter(l => l.url).map(l =>
+      `<a class="chip" href="${esc(l.url)}" target="_blank" rel="noopener">${l.icon} ${esc(l.label)}</a>`))
+    .concat([`<a class="chip" href="${esc(SITE.cv)}">📄 CV</a>`]).join("");
+  return `<div class="banner-art">${art}</div>
+    <div class="banner-info">
+      <img class="avatar-lg" src="${esc(SITE.photo)}" alt="Photo of ${esc(SITE.name)}">
+      <div class="who">
+        <h1>${esc(SITE.name)}</h1>
+        <p class="who-title">${esc(SITE.title)} · ${esc(SITE.affiliation)}</p>
+        <p class="who-loc">📍 ${esc(SITE.location)}</p>
+        <div class="chips">${chips}</div>
+      </div>
+    </div>`;
 }
 
 /* ------------------------- drawn landscapes for the home page ------------------------- */
@@ -204,13 +211,13 @@ function renderHome(root) {
   root.innerHTML = `<div class="bg">${slides.map((s, i) => `<div class="slide${i === 0 ? " on" : ""}">${s.html}</div>`).join("")}<div class="shade"></div></div>
     <section class="hero">
       <div class="card">
-        <img class="avatar" src="${esc(SITE.photo)}" alt="Photo of ${esc(SITE.name)}">
+        <img class="avatar-lg" src="${esc(SITE.photo)}" alt="Photo of ${esc(SITE.name)}">
         <h1>${esc(SITE.name)}</h1>
         <div class="role">${esc(SITE.title)} · ${esc(SITE.affiliation)}</div>
         <p class="bio">${esc(SITE.tagline)}</p>
         <p class="quote">${esc(SITE.quote)}</p>
         <div class="btns">
-          <a class="btn solid" href="publications.html">Publications</a>
+          <a class="btn solid" href="experience.html">Experience</a>
           <a class="btn solid" href="${esc(SITE.cv)}">CV</a>
           <a class="btn" href="about.html">About</a>
           <a class="btn" href="news.html">News</a>
@@ -245,8 +252,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const page = document.body.dataset.page;
   const nav = document.getElementById("nav");
   if (nav) nav.innerHTML = navHTML(page);
-  const sb = document.getElementById("sidebar");
-  if (sb) sb.innerHTML = sideHTML();
+  const bn = document.getElementById("banner");
+  if (bn) bn.innerHTML = bannerHTML(page);
+  const ft = document.getElementById("footer");
+  if (ft) ft.innerHTML = `© ${new Date().getFullYear()} ${esc(SITE.name)} · Updated ${esc(SITE.updated)}`;
   const home = document.getElementById("home-root");
   if (home) renderHome(home);
 
