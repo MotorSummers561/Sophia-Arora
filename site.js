@@ -5,13 +5,16 @@
    ===================================================================== */
 const SITE = {
   name: "Sophia Arora",
-  title: "[Your title, e.g. Student / Analyst / Engineer]",
-  affiliation: "[Your school or company]",
+  title: "GIS Coordinator",
+  affiliation: "GIST Graduate",
   location: "[Your city, State]",
   photo: "IMG_0566.jpg",
   cv: "Sophia_Arora_Resume_Public.pdf",
-  tagline: "[One or two sentences about what you do and care about.]",
-  quote: "[A favorite quote or personal motto.]",
+  tagline: "Supporting Community Development Through GIS.",
+  quote: "If we could change ourselves, the tendencies in the world would also change. As a man changes his own nature, so does the attitude of the world change towards him.",
+  quoteAuthor: "Mahatma Gandhi",
+  quoteSourceName: "Integral Leadership Review (Transdisciplinary Leadership)",
+  quoteSourceUrl: "https://transdisciplinaryleadership.org/16872-gandhi/",
   updated: "Dec 1, 2026",
   email: "",                                   // e.g. "you@example.com"
   links: [
@@ -215,7 +218,7 @@ function renderHome(root) {
         <h1>${esc(SITE.name)}</h1>
         <div class="role">${esc(SITE.title)} · ${esc(SITE.affiliation)}</div>
         <p class="bio">${esc(SITE.tagline)}</p>
-        <p class="quote">${esc(SITE.quote)}</p>
+        <p class="quote">“${esc(SITE.quote)}”<br><span class="by">— ${esc(SITE.quoteAuthor)}</span></p>
         <div class="btns">
           <a class="btn solid" href="experience.html">Experience</a>
           <a class="btn solid" href="${esc(SITE.cv)}">CV</a>
@@ -254,6 +257,10 @@ document.addEventListener("DOMContentLoaded", () => {
   if (nav) nav.innerHTML = navHTML(page);
   const bn = document.getElementById("banner");
   if (bn) bn.innerHTML = bannerHTML(page);
+  const mq = document.getElementById("my-quote");
+  if (mq) mq.textContent = "“" + SITE.quote + "” — " + SITE.quoteAuthor;
+  const qs = document.getElementById("quote-source");
+  if (qs) qs.innerHTML = `📖 Where I found this: <a href="${esc(SITE.quoteSourceUrl)}" target="_blank" rel="noopener">${esc(SITE.quoteSourceName)}</a>`;
   const ft = document.getElementById("footer");
   if (ft) ft.innerHTML = `© ${new Date().getFullYear()} ${esc(SITE.name)} · Updated ${esc(SITE.updated)}`;
   const home = document.getElementById("home-root");
