@@ -7,7 +7,6 @@ const SITE = {
   name: "Sophia Arora",
   title: "GIS Coordinator",
   affiliation: "GIST Graduate",
-  location: "[Your city, State]",
   photo: "IMG_0566.jpg",
   cv: "Sophia_Arora_Resume_Public.pdf",
   tagline: "Supporting Community Development Through GIS.",
@@ -103,7 +102,6 @@ function bannerHTML(page) {
       <div class="who">
         <h1>${esc(SITE.name)}</h1>
         <p class="who-title">${esc(SITE.title)} · ${esc(SITE.affiliation)}</p>
-        <p class="who-loc">📍 ${esc(SITE.location)}</p>
         <div class="chips">${chips}</div>
       </div>
     </div>`;
