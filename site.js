@@ -36,54 +36,31 @@ const SITE = {
 const NAV = [
   ["home", "Homepage", "index.html"],
   ["about", "About", "about.html"],
-  ["news", "News", "news.html"],
   ["education", "Education", "education.html"],
   ["experience", "Experience", "experience.html"],
-  ["honors", "Honors", "honors.html"],
-  ["presentation", "Presentation", "presentation.html"],
+  ["honors", "Honors & Presentations", "honors.html"],
   ["service", "Service", "service.html"],
-  ["industry", "Industry", "industry.html"]
+  ["media", "Media", "media.html"]
 ];
-const MORE = [
-  ["media", "Media", "media.html"],
-  ["blog", "Blog", "blog.html"],
-  ["videos", "Videos", "videos.html"],
-  ["gallery", "Gallery", "gallery.html"],
-  ["misc", "Misc.", "misc.html"]
-];
-
 /* ---------------------------- code below: no need to edit ---------------------------- */
 
 function esc(s) {
   return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 }
 
-function setTheme(t) {
-  document.documentElement.setAttribute("data-theme", t);
-  try { localStorage.setItem("theme", t); } catch (e) {}
-}
-(function () {
-  let saved = null;
-  try { saved = localStorage.getItem("theme"); } catch (e) {}
-  document.documentElement.setAttribute("data-theme", saved || "dark");
-})();
+document.documentElement.setAttribute("data-theme", "dark");  // dark mode only
 
 function navHTML(page) {
   const a = ([key, label, href]) =>
     `<a href="${href}"${key === page ? ' class="active"' : ""}>${esc(label)}</a>`;
-  const moreActive = MORE.some(m => m[0] === page);
   return `<div class="nav-inner">
     <a class="brand" href="index.html">${esc(SITE.name)}</a>
     ${NAV.map(a).join("")}
     <a href="${esc(SITE.cv)}">CV</a>
-    <div class="more">
-      <button class="more-btn" type="button"${moreActive ? ' style="font-weight:700;color:var(--accent)"' : ""}>More ▾</button>
-      <div class="menu">${MORE.map(a).join("")}</div>
-    </div>
   </div>`;
 }
 
-const ORDER = NAV.concat(MORE).map(x => x[0]);
+const ORDER = NAV.map(x => x[0]);
 
 /* Big banner at the top of every inner page: a landscape (different on each page),
    with your large photo overlapping it, plus your name and link chips. */
@@ -221,7 +198,6 @@ function renderHome(root) {
           <a class="btn solid" href="experience.html">Experience</a>
           <a class="btn solid" href="${esc(SITE.cv)}">CV</a>
           <a class="btn" href="about.html">About</a>
-          <a class="btn" href="news.html">News</a>
           ${SITE.links.filter(l => l.url).slice(0, 2).map(l =>
             `<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}
         </div>
@@ -263,18 +239,4 @@ document.addEventListener("DOMContentLoaded", () => {
   if (ft) ft.innerHTML = `© ${new Date().getFullYear()} ${esc(SITE.name)} · Updated ${esc(SITE.updated)}`;
   const home = document.getElementById("home-root");
   if (home) renderHome(home);
-
-  const btn = document.createElement("button");
-  btn.className = "theme-btn";
-  btn.type = "button";
-  btn.setAttribute("aria-label", "Toggle light and dark mode");
-  btn.textContent = "🌓";
-  btn.onclick = () => setTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
-  document.body.appendChild(btn);
-
-  const more = document.querySelector(".more");
-  if (more) {
-    more.querySelector(".more-btn").onclick = e => { e.stopPropagation(); more.classList.toggle("open"); };
-    document.addEventListener("click", () => more.classList.remove("open"));
-  }
 });
