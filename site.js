@@ -54,15 +54,6 @@ const PRESENTATIONS = [
     link: "", linkLabel: "View presentation"
   },
   {
-    title: "Geodatabase Project at TxGIS Day",
-    date: "2025",
-    context: "TxGIS Day · Texas A&M University, College Station, Texas",
-    concept: "A GIS team standardized and integrated 50+ environmental and public health datasets into two relational geodatabases built for SQL querying, spatial analysis, and visualization in ArcGIS.",
-    did: "Led the team as Team Leader and presented the spatial analysis findings, methods, results, implications, and comparisons to academic and professional audiences as a student presenter.",
-    skills: "Team leadership, geodatabase design, SQL, spatial analysis, ArcGIS, presenting",
-    link: "", linkLabel: "View presentation"
-  },
-  {
     title: "Assessing School Districts in the Greater Austin Metropolitan Area",
     date: "August 2025 – December 2025",
     context: "GEOG 392: GIS Programming · Texas A&M University",
