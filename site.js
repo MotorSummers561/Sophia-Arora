@@ -38,8 +38,8 @@ const NAV = [
   ["about", "About", "about.html"],
   ["education", "Education", "education.html"],
   ["experience", "Experience", "experience.html"],
-  ["honors", "Honors & Service", "honors.html"],
-  ["talks", "Talks", "talks.html"],
+  ["honors", "Leadership & Honors", "honors.html"],
+  ["presentations", "Presentations", "presentations.html"],
   ["media", "Media", "media.html"]
 ];
 /* ---------------------------- code below: no need to edit ---------------------------- */
