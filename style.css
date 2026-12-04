@@ -67,6 +67,16 @@ blockquote{margin:18px 0;padding:14px 20px;background:var(--bg);border-left:4px 
 .icard .ico{font-size:28px;line-height:1.2}
 .icard h4{font-family:Georgia,"Iowan Old Style",serif;font-size:17px;margin:8px 0}
 .icard p{font-size:14px;color:var(--muted);margin:0}
+/* presentation cards */
+.pcard{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+.pcard .p-date{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.05em;text-transform:uppercase}
+.page .pcard h3{margin:2px 0 2px;font-size:19px}
+.pcard .p-ctx{font-size:14px;font-weight:600;margin-bottom:10px}
+.page .pcard .p-row{margin:0 0 8px;font-size:14.5px}
+.pcard .p-row b{color:var(--accent)}
+.pbtn{display:inline-block;margin-top:10px;padding:7px 16px;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:600;font-size:13px;text-decoration:none}
+.pbtn:hover{opacity:.85}
+.chip small{color:var(--muted);font-size:11px}
 #footer{text-align:center;color:var(--muted);font-size:12px;padding:0 20px 50px}
 
 /* ---------- timelines become cards (Education, Experience) ---------- */

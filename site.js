@@ -14,8 +14,9 @@ const SITE = {
   quoteAuthor: "Mahatma Gandhi",
   quoteSourceName: "Integral Leadership Review (Transdisciplinary Leadership)",
   quoteSourceUrl: "https://transdisciplinaryleadership.org/16872-gandhi/",
-  updated: "Dec 1, 2026",
-  email: "",                                   // e.g. "you@example.com"
+  updated: "Dec 3, 2026",              // when you last changed the site (shown in the page footer)
+  cvUpdated: "December 3, 2026",       // when you last updated your resume (shown next to the CV button and on the home page)
+  email: "sophia.arora561@gmail.com",   // adds an Email button next to your links. Leave "" to hide it.
   links: [
     { label: "LinkedIn",       icon: "💼", url: "https://www.linkedin.com/in/sophia-arora-914024249" },
     { label: "GitHub",         icon: "💻", url: "" },   // https://github.com/yourname
@@ -32,6 +33,99 @@ const SITE = {
   photos: [],
   slideSeconds: 7
 };
+
+
+/* =====================================================================
+   PRESENTATIONS. Each { ... } below is one card on the Presentations page.
+   To add your slides: upload the PowerPoint or PDF to your repository, then put
+   its exact file name in  link: "..."  (for example link: "LTS-Analysis.pdf").
+   The "View presentation" button only appears when link is filled in.
+   Change linkLabel to something else (for example "Download slides") if you like.
+   To add another presentation, copy a whole { ... }, block and paste it below.
+   ===================================================================== */
+const PRESENTATIONS = [
+  {
+    title: "Level of Traffic Stress (LTS) Analysis of Active Transportation Feasibility for Students in CSISD",
+    date: "January 2026 – May 2026",
+    context: "GEOG 476: GIS Practicum · Texas A&M University",
+    concept: "Assessed how safe it is for students to walk and bike to school by classifying roadway traffic stress, in order to identify neighborhoods that already support safe routes and highlight areas where transportation planning could improve.",
+    did: "Processed and standardized road network, traffic, sidewalk, bicycle infrastructure, and school attendance boundary data to classify roadway stress levels. Ran GIS-based network analysis to generate and illustrate safe, accessible travel zones to schools, and evaluated accessibility within the attendance zones of Creek View Elementary School (CVEM) and Forest Ridge Elementary School (FREM).",
+    skills: "Level of Traffic Stress analysis, network analysis, data standardization, GIS mapping, stakeholder engagement",
+    link: "", linkLabel: "View presentation"
+  },
+  {
+    title: "Geodatabase Project at TxGIS Day",
+    date: "2025",
+    context: "TxGIS Day · Texas A&M University, College Station, Texas",
+    concept: "A GIS team standardized and integrated 50+ environmental and public health datasets into two relational geodatabases built for SQL querying, spatial analysis, and visualization in ArcGIS.",
+    did: "Led the team as Team Leader and presented the spatial analysis findings, methods, results, implications, and comparisons to academic and professional audiences as a student presenter.",
+    skills: "Team leadership, geodatabase design, SQL, spatial analysis, ArcGIS, presenting",
+    link: "", linkLabel: "View presentation"
+  },
+  {
+    title: "Assessing School Districts in the Greater Austin Metropolitan Area",
+    date: "August 2025 – December 2025",
+    context: "GEOG 392: GIS Programming · Texas A&M University",
+    concept: "Analyzed school district suitability across the Greater Austin area to find underserved regions and propose the best locations for future schools, supporting data-driven urban planning and educational accessibility.",
+    did: "Used Python and ArcPy to standardize and clean spatial datasets, run hotspot and buffer analyses, and overlay demographic, socioeconomic, and crime data to evaluate school service coverage. Built network-based service areas to show where coverage falls short.",
+    skills: "Python, ArcPy, hotspot analysis, buffer analysis, network analysis, data cleaning, urban planning",
+    link: "", linkLabel: "View presentation"
+  },
+  {
+    title: "Different Types of Pollution Effects on Health Outcomes",
+    date: "August 2025 – November 2025",
+    context: "GEOG 391: Geodatabases · Texas A&M University",
+    concept: "Analyzed how air and noise pollution affect health outcomes across the contiguous United States.",
+    did: "Built and cleaned databases using SQL, Microsoft Access, and SQL Server Management, aggregated county-level data to the state level, and classified states as urban or rural. Created bivariate maps, feature layers, and ArcGIS Online dashboards to visualize the relationships between pollution and health.",
+    skills: "SQL, Microsoft Access, SQL Server Management, ArcGIS Online, bivariate mapping, dashboards, team management",
+    link: "", linkLabel: "View presentation"
+  },
+  {
+    title: "Flooding Dilemma: Ruidoso, New Mexico",
+    date: "",
+    context: "URPN 361: Urban Issues · Texas A&M University",
+    concept: "Examined the July 2025 flash floods in Ruidoso, New Mexico.",
+    did: "Analyzed the flash floods and assessed their causes, impacts, and the responses within the city.",
+    skills: "",
+    link: "", linkLabel: "View presentation"
+  },
+  {
+    title: "Haiti “Powerless” after its January 12, 2010 Earthquake",
+    date: "",
+    context: "GEOL 102: Principles of Geology Laboratory Project · Texas A&M University",
+    concept: "Examined the geological, infrastructural, and humanitarian impacts of Haiti’s 2010 earthquake.",
+    did: "Collaborated with a team to study strike-slip fault mechanics, major power-grid failures, and Myk Manon’s restoration efforts. Evaluated weak pre-disaster infrastructure, the collapse of the education system, key societal impacts, and recovery strategies for rebuilding essential services.",
+    skills: "",
+    link: "", linkLabel: "View presentation"
+  },
+  {
+    title: "Hangman",
+    date: "",
+    context: "ENGR 102: Engineering Lab I Computation · Texas A&M University",
+    concept: "A word-guessing game that tests spelling, vocabulary, and critical thinking. It has Player vs Player and Player vs Computer modes with Easy and Hard difficulty, and players get 7 attempts: correct letters are revealed and each wrong guess adds to the hangman figure.",
+    did: "Developed the game in Python, combining gameplay with programming and problem-solving.",
+    skills: "Python, programming, problem-solving",
+    link: "", linkLabel: "View presentation"
+  },
+  {
+    title: "International Trade and Globalization",
+    date: "",
+    context: "IDIS 240: Introduction to Industrial Distribution · Texas A&M University",
+    concept: "Explored the benefits and challenges of international trade and globalization, including the roles of foreign policy, currency exchange, tariffs, and inflation, and globalization’s effects on culture, technology, and innovation, as well as risks such as geopolitical instability.",
+    did: "Analyzed these factors and proposed solutions, including culturalization, pricing strategies, and diplomatic efforts, to address challenges in global expansion, compliance, and managing multiple locations.",
+    skills: "",
+    link: "", linkLabel: "View presentation"
+  },
+  {
+    title: "Optimizing Trash Can Placement at Texas A&M",
+    date: "",
+    context: "GEOG 352: GNSS in the Geosciences Project · Texas A&M University",
+    concept: "Optimized where trash cans are placed across Texas A&M’s main campus to improve waste management and promote a cleaner, more sustainable environment.",
+    did: "Mapped trash can locations and noted their usage with ArcGIS Field Maps. The team surveyed different areas to ensure full coverage despite GPS and connectivity challenges. Analyzed spacing and density to identify underserved or overserved areas and provided data-driven recommendations.",
+    skills: "ArcGIS Field Maps, GNSS, spatial analysis, data collection",
+    link: "", linkLabel: "View presentation"
+  }
+];
 
 const NAV = [
   ["home", "Homepage", "index.html"],
@@ -69,10 +163,10 @@ function bannerHTML(page) {
   const art = (Array.isArray(SITE.photos) && SITE.photos.length)
     ? `<img src="${esc(SITE.photos[i % SITE.photos.length].file)}" alt="">`
     : SCENES[i % SCENES.length].svg();
-  const chips = (SITE.email ? [`<a class="chip" href="mailto:${esc(SITE.email)}">✉️ Email</a>`] : [])
-    .concat(SITE.links.filter(l => l.url).map(l =>
-      `<a class="chip" href="${esc(l.url)}" target="_blank" rel="noopener">${l.icon} ${esc(l.label)}</a>`))
-    .concat([`<a class="chip" href="${esc(SITE.cv)}">📄 CV</a>`]).join("");
+  const chips = SITE.links.filter(l => l.url).map(l =>
+      `<a class="chip" href="${esc(l.url)}" target="_blank" rel="noopener">${l.icon} ${esc(l.label)}</a>`)
+    .concat(SITE.email ? [`<a class="chip" href="mailto:${esc(SITE.email)}">✉️ Email</a>`] : [])
+    .concat([`<a class="chip" href="${esc(SITE.cv)}">📄 CV <small>· updated ${esc(SITE.cvUpdated)}</small></a>`]).join("");
   return `<div class="banner-art">${art}</div>
     <div class="banner-info">
       <img class="avatar-lg" src="${esc(SITE.photo)}" alt="Photo of ${esc(SITE.name)}">
@@ -200,8 +294,9 @@ function renderHome(root) {
           <a class="btn" href="about.html">About</a>
           ${SITE.links.filter(l => l.url).slice(0, 2).map(l =>
             `<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}
+          ${SITE.email ? `<a class="btn" href="mailto:${esc(SITE.email)}">✉️ Email</a>` : ""}
         </div>
-        <div class="updated">Updated ${esc(SITE.updated)}</div>
+        <div class="updated">Resume updated ${esc(SITE.cvUpdated)}</div>
       </div>
       <div class="connect">${contact}</div>
     </section>
@@ -225,6 +320,19 @@ function renderHome(root) {
   start();
 }
 
+
+function renderPresentations(root) {
+  root.innerHTML = PRESENTATIONS.map(p => `<article class="pcard">
+    ${p.date ? `<div class="p-date">${esc(p.date)}</div>` : ""}
+    <h3>${esc(p.title)}</h3>
+    <div class="p-ctx">${esc(p.context)}</div>
+    <p class="p-row"><b>Overall concept:</b> ${esc(p.concept)}</p>
+    <p class="p-row"><b>What I did:</b> ${esc(p.did)}</p>
+    ${p.skills ? `<div class="tl-skills"><strong>Skills:</strong> ${esc(p.skills)}</div>` : ""}
+    ${p.link ? `<a class="pbtn" href="${esc(p.link)}" target="_blank" rel="noopener">📄 ${esc(p.linkLabel || "View presentation")}</a>` : ""}
+  </article>`).join("");
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   const page = document.body.dataset.page;
   const nav = document.getElementById("nav");
@@ -237,6 +345,8 @@ document.addEventListener("DOMContentLoaded", () => {
   if (qs) qs.innerHTML = `📖 Where I found this: <a href="${esc(SITE.quoteSourceUrl)}" target="_blank" rel="noopener">${esc(SITE.quoteSourceName)}</a>`;
   const ft = document.getElementById("footer");
   if (ft) ft.innerHTML = `© ${new Date().getFullYear()} ${esc(SITE.name)} · Updated ${esc(SITE.updated)}`;
+  const pl = document.getElementById("presentation-list");
+  if (pl) renderPresentations(pl);
   const home = document.getElementById("home-root");
   if (home) renderHome(home);
 });
