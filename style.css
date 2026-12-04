@@ -78,6 +78,7 @@ blockquote{margin:18px 0;padding:14px 20px;background:var(--bg);border-left:4px 
 .tl-title{font-weight:700;font-size:16px}
 .tl-desc{color:var(--muted);font-size:14px}
 .tl-desc+.tl-desc{margin-top:8px}
+.tl-title+.tl-org{margin:1px 0 6px}
 .tl-org{font-size:14px;font-weight:600}
 .tl-skills{margin-top:8px;font-size:13.5px;color:var(--accent);line-height:1.5}
 .tl-skills strong{color:var(--text)}
