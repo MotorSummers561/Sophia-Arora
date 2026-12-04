@@ -1,3 +1,6 @@
+## 🚧 Work in Progress 🚧
+
+<!--
 ## 🌐 Personal Website
 
 Welcome to the repository for my personal website!
@@ -10,13 +13,17 @@ This website serves as my personal portfolio and professional space, highlightin
   </a>
 </p>
 
+
 ## 🛠️ Built With
 
 - HTML
 - CSS
 - JavaScript
 
+---
 
 ## 👩‍💻 About
 
-Designed and developed by Sophia Arora.
+Designed and developed by **Sophia Arora**.
+
+-->
