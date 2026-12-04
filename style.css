@@ -77,7 +77,10 @@ blockquote{margin:18px 0;padding:14px 20px;background:var(--bg);border-left:4px 
 .tl-date{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.05em;text-transform:uppercase}
 .tl-title{font-weight:700;font-size:16px}
 .tl-desc{color:var(--muted);font-size:14px}
+.tl-desc+.tl-desc{margin-top:8px}
 .tl-org{font-size:14px;font-weight:600}
+.tl-skills{margin-top:8px;font-size:13.5px;color:var(--accent);line-height:1.5}
+.tl-skills strong{color:var(--text)}
 
 /* ---------- gallery / videos ---------- */
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
