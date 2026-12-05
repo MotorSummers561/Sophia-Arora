@@ -207,3 +207,10 @@ body[data-page="media"]{--accent:var(--fern)}
 .pcard .p-presented b{color:var(--gold)}
 .icard{background:linear-gradient(160deg,#15231c,#1c3025)}
 .pbtn,.year{color:#14201a}
+
+/* ---------- varied card backgrounds (tinted by each card's accent) ---------- */
+.page{background:linear-gradient(180deg,#1f2321,#1a1f1c);border-color:#3b4440}
+.tl-item,.pcard,.icard{background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 14%,#161a17),color-mix(in srgb,var(--accent) 7%,#1a1e1b));border-color:color-mix(in srgb,var(--accent) 28%,#2a302c)}
+.tl-item,.pcard{border-left-color:var(--accent)}
+.icard{border-top-color:var(--accent)}
+.pcard .p-presented{background:rgba(224,182,87,.12)}

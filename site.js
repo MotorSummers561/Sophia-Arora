@@ -84,6 +84,15 @@ const PRESENTATIONS = [
     link: "NM-Flooding-Ruidoso.pdf", linkLabel: "View presentation (PDF)"
   },
   {
+    title: "Optimizing Trash Can Placement at Texas A&M",
+    date: "January 2025 – May 2025",
+    context: "GEOG 352: GNSS in the Geosciences Project · Texas A&M University",
+    concept: "Optimized where trash cans are placed across Texas A&M’s main campus to improve waste management and promote a cleaner, more sustainable environment.",
+    did: "A team survey with ArcGIS Field Maps recorded each trash can location and flagged overflow. A heat map showed strong coverage at the MSC, Rudder Tower, Koldus, and the Quad, but gaps at south Aggie Park, Spence Field, and around Kyle Field, where game-day crowds are largest. Recommendations: add bins in those areas, and start with a phased rollout of temporary bins. Lesson: field data collection requires coordinating a team so coverage is complete.",
+    skills: "ArcGIS Field Maps, GNSS, spatial analysis, data collection",
+    link: "Waste-Management-Trash-Cans.pdf", linkLabel: "View poster (PDF)"
+  },
+  {
     title: "Haiti “Powerless” after its January 12, 2010 Earthquake",
     date: "January 2024 – May 2024",
     context: "GEOL 102: Principles of Geology Laboratory Project · Texas A&M University",
@@ -93,15 +102,6 @@ const PRESENTATIONS = [
     link: "Haiti-Earthquake-2010.pdf", linkLabel: "View presentation (PDF)"
   },
   {
-    title: "Hangman",
-    date: "January 2023 – May 2023",
-    context: "ENGR 102: Engineering Lab I Computation · Texas A&M University",
-    concept: "A word-guessing game that tests spelling, vocabulary, and critical thinking. It has Player vs Player and Player vs Computer modes with Easy and Hard difficulty, and players get 7 attempts: correct letters are revealed and each wrong guess adds to the hangman figure.",
-    did: "Built in Python, the game turned programming basics (loops, conditions, and user input) into a working project, and showed how breaking a problem into small steps makes it manageable.",
-    skills: "Python, programming, problem-solving",
-    link: "", linkLabel: "", placeholder: "Presentation coming soon"
-  },
-  {
     title: "International Trade and Globalization",
     date: "August 2023 – December 2023",
     context: "IDIS 240: Introduction to Industrial Distribution · Texas A&M University",
@@ -109,15 +109,6 @@ const PRESENTATIONS = [
     did: "Trade was weighed on both sides: expanding markets and a growing economy against foreign policy tensions, managing multiple locations, currency swings, tariffs, and payroll and compliance across countries. Globalization brings access to new cultures, faster spread of technology, and lower prices, but costly overseas expansion. Proposed solutions were diversification and culturalization, pricing and payroll strategies, and diplomacy. Lesson: global growth works when strategy is adjusted to the specific issues of each market. Sophia served as the team's Marketing Manager.",
     skills: "Research, analysis, teamwork, presenting",
     link: "International-Trade-Globalization.pdf", linkLabel: "View presentation (PDF)"
-  },
-  {
-    title: "Optimizing Trash Can Placement at Texas A&M",
-    date: "January 2025 – May 2025",
-    context: "GEOG 352: GNSS in the Geosciences Project · Texas A&M University",
-    concept: "Optimized where trash cans are placed across Texas A&M’s main campus to improve waste management and promote a cleaner, more sustainable environment.",
-    did: "A team survey with ArcGIS Field Maps recorded each trash can location and flagged overflow. A heat map showed strong coverage at the MSC, Rudder Tower, Koldus, and the Quad, but gaps at south Aggie Park, Spence Field, and around Kyle Field, where game-day crowds are largest. Recommendations: add bins in those areas, and start with a phased rollout of temporary bins. Lesson: field data collection requires coordinating a team so coverage is complete.",
-    skills: "ArcGIS Field Maps, GNSS, spatial analysis, data collection",
-    link: "Waste-Management-Trash-Cans.pdf", linkLabel: "View poster (PDF)"
   }
 ];
 
