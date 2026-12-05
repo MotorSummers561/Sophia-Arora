@@ -146,3 +146,8 @@ body.home{background:#0f1a15}
   .caption{display:none}
 }
 @media(prefers-reduced-motion:reduce){.slide{transition:none}}
+
+.p-actions{display:flex;flex-wrap:wrap;gap:8px}
+.pbtn.soon{background:transparent;border:1px dashed var(--line);color:var(--muted,#b9b3a3);cursor:default}
+.pbtn.soon:hover{opacity:1}
+.pbtn.alt{background:transparent;border:1px solid var(--accent);color:var(--accent)}
