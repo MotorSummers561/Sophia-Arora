@@ -53,34 +53,25 @@ const PRESENTATIONS = [
     skills: "Level of Traffic Stress analysis, network analysis, data standardization, GIS mapping, stakeholder engagement",
     link: "LTS-Analysis-CSISD.pptx", linkLabel: "View presentation (PowerPoint)"
   },
-  {
-    title: "Geodatabase Project at TxGIS Day",
-    date: "2025",
-    context: "TxGIS Day · Texas A&M University, College Station, Texas",
-    concept: "A GIS team standardized and integrated 50+ environmental and public health datasets into two relational geodatabases built for SQL querying, spatial analysis, and visualization in ArcGIS.",
-    did: "The project was presented to academic and professional audiences, covering methods, results, implications, and comparisons, with Sophia serving as Team Leader. Working across multiple agencies showed how much inconsistent definitions and reporting standards affect whether datasets can be compared, and why clear documentation and a shared structure matter when a team builds one database together.",
-    skills: "Team leadership, geodatabase design, SQL, spatial analysis, ArcGIS, presenting",
-    link: "", linkLabel: "",
-    extra: [{ label: "TxGIS Day session page", url: "https://txgisday.org/sessions/details/53efeeed-32bb-422a-a39c-b9a5406da68b" }],
-    placeholder: "Slides coming soon"
-  },
+
   {
     title: "Assessing School Districts in the Greater Austin Metropolitan Area",
     date: "August 2025 – December 2025",
     context: "GEOG 392: GIS Programming · Texas A&M University",
     concept: "Analyzed school district suitability across the Greater Austin area to find underserved regions and propose the best locations for future schools, supporting data-driven urban planning and educational accessibility.",
-    did: "Spatial datasets were cleaned and standardized with Python and ArcPy, then hotspot and buffer analyses were run alongside demographic, socioeconomic, and crime data to see how well schools serve their surroundings. Network-based service areas revealed where coverage falls short. The project showed how scripting makes repeatable, defensible planning analysis possible.",
+    did: "Population, income, poverty, crime, land cover, and school data were reprojected into one coordinate system, then analyzed with hotspot analysis, 1–2 mile buffers, a road-based network service area model, and weighted-overlay suitability mapping. Findings: the central urban corridor showed the highest suitability, supporting the hypothesis that denser, more developed areas suit schools best, but some central schools appear to be over-serving while outer areas have fewer houses served, pointing to a mismatch between school placement and population that future planning should address. Lessons: scripting in Python and ArcPy makes a multi-county analysis repeatable, and standardizing data first is what makes layers comparable.",
     skills: "Python, ArcPy, hotspot analysis, buffer analysis, network analysis, data cleaning, urban planning",
-    link: "", linkLabel: "", placeholder: "Presentation coming soon"
+    link: "Austin-School-Districts.pptx", linkLabel: "View presentation (PowerPoint)"
   },
   {
-    title: "Different Types of Pollution Effects on Health Outcomes",
+    title: "Different Types of Pollution Effects on Health Outcomes (Geodatabase Project)",
     date: "August 2025 – November 2025",
-    context: "GEOG 391: Geodatabases · Texas A&M University",
-    concept: "Analyzed how air and noise pollution affect health outcomes across the contiguous United States. Began as a study of Northgate construction noise and sleep, and grew into a national look at pollution and health.",
-    did: "Two databases (air and noise) were built from EPA, CDC, and Census data, with counties aggregated to states and an urban/rural metric (65%+ urban) created in SQL. Bivariate maps and two ArcGIS Online dashboards compared pollution against health outcomes. Findings: pollution clearly relates to health, but the pattern was not consistent, since some urban states looked healthier while some rural states had worse outcomes for their population. Lessons: agencies define and report pollution and health data differently, and factors like healthcare access would strengthen the analysis.",
-    skills: "SQL, Microsoft Access, SQL Server Management, ArcGIS Online, bivariate mapping, dashboards, team management",
-    link: "Geodatabases-Pollution-Health.pdf", linkLabel: "View presentation (PDF)"
+    context: "GEOG 391: Geodatabases · Presented at TxGIS Day · Texas A&M University",
+    concept: "A team of five (Northgate Keepers) integrated 50+ environmental and public health datasets into two relational geodatabases, one for air pollution and one for noise, to study how pollution affects health across the contiguous United States. The project began as a look at Northgate construction noise and sleep, and grew into a national study.",
+    did: "Data from the EPA, CDC, and Census was cleaned and standardized, counties were aggregated to states, and an urban/rural metric (65%+ urban) was built in SQL. Bivariate maps and two ArcGIS Online dashboards compared pollution against health outcomes. Findings: pollution clearly relates to health, but the pattern was not consistent, since some urban states looked healthier while some rural states had worse outcomes for their population. Lessons: agencies define and report pollution and health data differently, standardized definitions make comparison possible, and factors like healthcare access would strengthen the analysis. The work was presented at TxGIS Day to academic and professional audiences, with Sophia serving as Team Leader.",
+    skills: "Team leadership, geodatabase design, SQL, Microsoft Access, SQL Server Management, ArcGIS Online, bivariate mapping, dashboards, presenting",
+    link: "Geodatabases-Pollution-Health.pdf", linkLabel: "View presentation (PDF)",
+    extra: [{ label: "TxGIS Day session page", url: "https://txgisday.org/sessions/details/53efeeed-32bb-422a-a39c-b9a5406da68b" }]
   },
   {
     title: "Flooding Dilemma: Ruidoso, New Mexico",
@@ -93,7 +84,7 @@ const PRESENTATIONS = [
   },
   {
     title: "Haiti “Powerless” after its January 12, 2010 Earthquake",
-    date: "",
+    date: "Spring 2024",
     context: "GEOL 102: Principles of Geology Laboratory Project · Texas A&M University",
     concept: "Examined the geological, infrastructural, and humanitarian impacts of Haiti’s 2010 earthquake.",
     did: "The 7.0 quake struck along a strike-slip fault between the North American and Caribbean plates. Because Haiti had weak infrastructure, little electricity access, and a struggling education system, the damage cascaded into power outages, lost schooling for 1.5 million children, and long-term recovery setbacks. Recovery efforts included Myk Manon’s power restoration, temporary learning spaces, and earthquake-protective building methods such as rubber dampeners. Lesson: geology causes the earthquake, but infrastructure and preparedness decide how severe the disaster becomes.",
@@ -102,7 +93,7 @@ const PRESENTATIONS = [
   },
   {
     title: "Hangman",
-    date: "",
+    date: "Spring 2023",
     context: "ENGR 102: Engineering Lab I Computation · Texas A&M University",
     concept: "A word-guessing game that tests spelling, vocabulary, and critical thinking. It has Player vs Player and Player vs Computer modes with Easy and Hard difficulty, and players get 7 attempts: correct letters are revealed and each wrong guess adds to the hangman figure.",
     did: "Built in Python, the game turned programming basics (loops, conditions, and user input) into a working project, and showed how breaking a problem into small steps makes it manageable.",
@@ -111,12 +102,12 @@ const PRESENTATIONS = [
   },
   {
     title: "International Trade and Globalization",
-    date: "",
+    date: "Fall 2023",
     context: "IDIS 240: Introduction to Industrial Distribution · Texas A&M University",
     concept: "Explored the benefits and challenges of international trade and globalization, including the roles of foreign policy, currency exchange, tariffs, and inflation, and globalization’s effects on culture, technology, and innovation, as well as risks such as geopolitical instability.",
-    did: "The factors behind global expansion were examined along with proposed solutions such as culturalization, pricing strategies, and diplomatic efforts. The main lesson was that expanding globally means balancing compliance, cultural differences, and managing multiple locations.",
-    skills: "Research, analysis, presenting",
-    link: "", linkLabel: "", placeholder: "Presentation coming soon"
+    did: "Trade was weighed on both sides: expanding markets and a growing economy against foreign policy tensions, managing multiple locations, currency swings, tariffs, and payroll and compliance across countries. Globalization brings access to new cultures, faster spread of technology, and lower prices, but costly overseas expansion. Proposed solutions were diversification and culturalization, pricing and payroll strategies, and diplomacy. Lesson: global growth works when strategy is adjusted to the specific issues of each market. Sophia served as the team's Marketing Manager.",
+    skills: "Research, analysis, teamwork, presenting",
+    link: "International-Trade-Globalization.pptx", linkLabel: "View presentation (PowerPoint)"
   },
   {
     title: "Optimizing Trash Can Placement at Texas A&M",
