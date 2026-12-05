@@ -151,3 +151,59 @@ body.home{background:#0f1a15}
 .pbtn.soon{background:transparent;border:1px dashed var(--line);color:var(--muted,#b9b3a3);cursor:default}
 .pbtn.soon:hover{opacity:1}
 .pbtn.alt{background:transparent;border:1px solid var(--accent);color:var(--accent)}
+
+/* ---------- extended forest palette ---------- */
+:root,:root[data-theme="dark"]{
+  --moss:#8fb36a;   /* fresh moss */
+  --fern:#5fa37a;   /* fern green */
+  --teal:#6fb3a0;   /* lake / spruce teal */
+  --lichen:#c5cf8a; /* pale lichen */
+  --gold:#e0b657;   /* aspen gold */
+  --clay:#cc6b3c;   /* red clay */
+  --bark:#9a7656;   /* bark brown */
+  --pine:#23402f;   /* deep pine */
+  --berry:#b4687a;  /* wild berry */
+}
+body{background:radial-gradient(900px 500px at 8% 0%,rgba(95,163,122,.12),transparent 70%),radial-gradient(800px 500px at 100% 30%,rgba(204,107,60,.08),transparent 70%),var(--bg);background-attachment:fixed}
+body.home{background:#0f1a15}
+.page{background:linear-gradient(180deg,#1d2e24,#18271f);border-color:#3a5143}
+.page h2{color:var(--lichen)}
+.page h3{color:var(--moss)}
+.page h2::after{width:72px;background:linear-gradient(90deg,var(--moss),var(--gold),var(--clay))}
+.page li::before{color:var(--moss)}
+a{color:var(--gold)}
+.brand{color:var(--gold)}
+.who-title{color:var(--lichen)}
+.banner-art::after{background:linear-gradient(180deg,rgba(18,48,34,.18) 30%,var(--bg) 100%)}
+.avatar-lg{outline-color:var(--gold)}
+.chip:nth-child(3n+1):hover{border-color:var(--moss);color:var(--moss)}
+.chip:nth-child(3n+2):hover{border-color:var(--teal);color:var(--teal)}
+.chip:nth-child(3n):hover{border-color:var(--gold);color:var(--gold)}
+.nav-inner a.active{background:var(--moss);color:#14201a}
+.nav-inner a:not(.brand):hover{background:#2a4034}
+blockquote{border-left-color:var(--moss)}
+.divider{color:var(--moss)}
+.divider span{background:linear-gradient(90deg,transparent,var(--moss),transparent);opacity:.5}
+/* page-by-page accent */
+body[data-page="about"]{--accent:var(--moss)}
+body[data-page="education"]{--accent:var(--gold)}
+body[data-page="experience"]{--accent:var(--clay)}
+body[data-page="honors"]{--accent:var(--gold)}
+body[data-page="presentations"]{--accent:var(--teal)}
+body[data-page="media"]{--accent:var(--fern)}
+/* cards rotate through the palette */
+.tl-item,.pcard,.icard{--accent:var(--clay)}
+.timeline>:nth-child(5n+1),.pcard:nth-of-type(5n+1),.cards>:nth-child(5n+1){--accent:var(--clay)}
+.timeline>:nth-child(5n+2),.pcard:nth-of-type(5n+2),.cards>:nth-child(5n+2){--accent:var(--moss)}
+.timeline>:nth-child(5n+3),.pcard:nth-of-type(5n+3),.cards>:nth-child(5n+3){--accent:var(--gold)}
+.timeline>:nth-child(5n+4),.pcard:nth-of-type(5n+4),.cards>:nth-child(5n+4){--accent:var(--teal)}
+.timeline>:nth-child(5n),.pcard:nth-of-type(5n),.cards>:nth-child(5n){--accent:var(--berry)}
+.tl-item,.pcard{background:linear-gradient(135deg,#15231c,#1a2b21)}
+.tl-skills,.tl-skills strong{color:inherit}
+.tl-skills{color:var(--accent)}
+.tl-skills strong{color:var(--text)}
+.pcard .p-row b{color:var(--accent)}
+.pcard .p-presented{background:rgba(224,182,87,.1);border:1px solid rgba(224,182,87,.35);border-radius:10px;padding:6px 12px}
+.pcard .p-presented b{color:var(--gold)}
+.icard{background:linear-gradient(160deg,#15231c,#1c3025)}
+.pbtn,.year{color:#14201a}
