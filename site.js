@@ -48,8 +48,7 @@ const PRESENTATIONS = [
     title: "Level of Traffic Stress (LTS) Analysis of Active Transportation Feasibility for Students in CSISD",
     date: "January 2026 – May 2026",
     context: "GEOG 476: GIS Practicum · Texas A&M University",
-    concept: "Assessed how safe it is for students to walk and bike to school by classifying roadway traffic stress, in order to identify neighborhoods that already support safe routes and highlight areas where transportation planning could improve.",
-    did: "Road type, speed, and sidewalk presence were combined into an LTS score for every street in the Creek View and Forest Ridge Elementary attendance zones (outside the bus zone, within a two-mile buffer), and the model was applied to the road network in ArcGIS with Python. The resulting map shows which routes are comfortable for students and which are not. Lessons came from a client-driven project: scope has to be confirmed early, null entries and sidewalk classifications take careful cleaning, and the final map and database have to be handed over in a form the client can use.",
+    concept: "Assessed how safe it is for students to walk and bike to school by classifying roadway traffic stress, in order to identify neighborhoods that already support safe routes and highlight areas where transportation planning could improve. Road type, speed, and sidewalk presence were scored for streets in the Creek View and Forest Ridge Elementary attendance zones for a client, with the final map and database delivered to him.",
     skills: "Level of Traffic Stress analysis, network analysis, data standardization, GIS mapping, stakeholder engagement",
     link: "LTS-Analysis-CSISD.pptx", linkLabel: "View presentation (PowerPoint)"
   },
@@ -58,8 +57,7 @@ const PRESENTATIONS = [
     title: "Assessing School Districts in the Greater Austin Metropolitan Area",
     date: "August 2025 – December 2025",
     context: "GEOG 392: GIS Programming · Texas A&M University",
-    concept: "Analyzed school district suitability across the Greater Austin area to find underserved regions and propose the best locations for future schools, supporting data-driven urban planning and educational accessibility.",
-    did: "Population, income, poverty, crime, land cover, and school data were reprojected into one coordinate system, then analyzed with hotspot analysis, 1–2 mile buffers, a road-based network service area model, and weighted-overlay suitability mapping. Findings: the central urban corridor showed the highest suitability, supporting the hypothesis that denser, more developed areas suit schools best, but some central schools appear to be over-serving while outer areas have fewer houses served, pointing to a mismatch between school placement and population that future planning should address. Lessons: scripting in Python and ArcPy makes a multi-county analysis repeatable, and standardizing data first is what makes layers comparable.",
+    concept: "Analyzed school district suitability across the Greater Austin area to find underserved regions and propose the best locations for future schools, supporting data-driven urban planning and educational accessibility. The analysis found the highest suitability in the central urban corridor, with some central schools over-serving while outer areas had fewer households served.",
     skills: "Python, ArcPy, hotspot analysis, buffer analysis, network analysis, data cleaning, urban planning",
     link: "Austin-School-Districts.pdf", linkLabel: "View presentation (PDF)"
   },
@@ -67,8 +65,7 @@ const PRESENTATIONS = [
     title: "Different Types of Pollution Effects on Health Outcomes (Geodatabase Project)",
     date: "August 2025 – December 2025",
     context: "GEOG 391: Geodatabases · Presented at TxGIS Day · Texas A&M University",
-    concept: "A team of five (Northgate Keepers) integrated 50+ environmental and public health datasets into two relational geodatabases, one for air pollution and one for noise, to study how pollution affects health across the contiguous United States. The project began as a look at Northgate construction noise and sleep, and grew into a national study.",
-    did: "Data from the EPA, CDC, and Census was cleaned and standardized, counties were aggregated to states, and an urban/rural metric (65%+ urban) was built in SQL. Bivariate maps and two ArcGIS Online dashboards compared pollution against health outcomes. Findings: pollution clearly relates to health, but the pattern was not consistent, since some urban states looked healthier while some rural states had worse outcomes for their population. Lessons: agencies define and report pollution and health data differently, standardized definitions make comparison possible, and factors like healthcare access would strengthen the analysis. Sophia served as Team Leader.",
+    concept: "A team of five (Northgate Keepers) integrated 50+ environmental and public health datasets into two relational geodatabases, one for air pollution and one for noise, to study how pollution affects health across the contiguous United States. The project began as a look at Northgate construction noise and sleep, and grew into a national study. Pollution clearly related to health outcomes, though the pattern was not consistent between urban and rural states. Sophia served as Team Leader.",
     skills: "Team leadership, geodatabase design, SQL, Microsoft Access, SQL Server Management, ArcGIS Online, bivariate mapping, dashboards, presenting",
     link: "Geodatabases-Pollution-Health.pdf", linkLabel: "View presentation (PDF)",
     presented: "TxGIS Day 2025 · Texas A&M University, College Station, Texas",
@@ -78,8 +75,7 @@ const PRESENTATIONS = [
     title: "Flooding Dilemma: Ruidoso, New Mexico",
     date: "August 2025 – December 2025",
     context: "URPN 361: Urban Issues · Texas A&M University",
-    concept: "Examined the July 2025 flash floods in Ruidoso, New Mexico, where the Rio Ruidoso peaked above 20 feet during monsoon season and hundreds of homes were damaged.",
-    did: "Severity traced back to wildfire burn scars, reduced soil absorption, steep slopes and narrow valleys, impermeable surfaces, and aging drainage. The impacts included displacement, infrastructure loss, and economic disruption, and exposed high-vulnerability zones through the fire-flood cycle. Responses were organized as immediate (FEMA aid, debris removal), short-term (burn scar clearing, drainage upgrades), and long-term (expanded drainage, limiting development in flood-prone areas, early warning). Takeaway: preparedness and planning save lives, and community spirit drives recovery.",
+    concept: "Examined the July 2025 flash floods in Ruidoso, New Mexico, where the Rio Ruidoso peaked above 20 feet during monsoon season and hundreds of homes were damaged. Wildfire burn scars, steep slopes, and aging drainage made the flooding severe, and the presentation outlined immediate, short-term, and long-term responses, with the takeaway that preparedness and planning save lives.",
     skills: "Urban planning, hazard analysis, research, presenting",
     link: "NM-Flooding-Ruidoso.pdf", linkLabel: "View presentation (PDF)"
   },
@@ -87,17 +83,16 @@ const PRESENTATIONS = [
     title: "Optimizing Trash Can Placement at Texas A&M",
     date: "January 2025 – May 2025",
     context: "GEOG 352: GNSS in the Geosciences Project · Texas A&M University",
-    concept: "Optimized where trash cans are placed across Texas A&M’s main campus to improve waste management and promote a cleaner, more sustainable environment.",
-    did: "A team survey with ArcGIS Field Maps recorded each trash can location and flagged overflow. A heat map showed strong coverage at the MSC, Rudder Tower, Koldus, and the Quad, but gaps at south Aggie Park, Spence Field, and around Kyle Field, where game-day crowds are largest. Recommendations: add bins in those areas, and start with a phased rollout of temporary bins. Lesson: field data collection requires coordinating a team so coverage is complete.",
+    concept: "Optimized where trash cans are placed across Texas A&M’s main campus to improve waste management and promote a cleaner, more sustainable environment. The team mapped bins with ArcGIS Field Maps and found strong coverage around the MSC, Rudder Tower, and the Quad, but gaps at south Aggie Park, Spence Field, and Kyle Field, leading to recommendations for a phased rollout of additional bins.",
     skills: "ArcGIS Field Maps, GNSS, spatial analysis, data collection",
-    link: "Waste-Management-Trash-Cans.pdf", linkLabel: "View poster (PDF)"
+    link: "Trash-Can-Placement-Slides.pdf", linkLabel: "View presentation (PDF)",
+    extra: [{ label: "View poster (PDF)", url: "Waste-Management-Trash-Cans.pdf" }]
   },
   {
     title: "Haiti “Powerless” after its January 12, 2010 Earthquake",
     date: "January 2024 – May 2024",
     context: "GEOL 102: Principles of Geology Laboratory Project · Texas A&M University",
-    concept: "Examined the geological, infrastructural, and humanitarian impacts of Haiti’s 2010 earthquake.",
-    did: "The 7.0 quake struck along a strike-slip fault between the North American and Caribbean plates. Because Haiti had weak infrastructure, little electricity access, and a struggling education system, the damage cascaded into power outages, lost schooling for 1.5 million children, and long-term recovery setbacks. Recovery efforts included Myk Manon’s power restoration, temporary learning spaces, and earthquake-protective building methods such as rubber dampeners. Lesson: geology causes the earthquake, but infrastructure and preparedness decide how severe the disaster becomes.",
+    concept: "Examined the geological, infrastructural, and humanitarian impacts of Haiti’s 2010 earthquake. The 7.0 strike-slip quake was made far worse by weak infrastructure, limited electricity, and a struggling education system, and recovery efforts included power restoration, temporary schools, and earthquake-resistant building methods.",
     skills: "Geology research, team collaboration, presenting",
     link: "Haiti-Earthquake-2010.pdf", linkLabel: "View presentation (PDF)"
   },
@@ -105,8 +100,7 @@ const PRESENTATIONS = [
     title: "International Trade and Globalization",
     date: "August 2023 – December 2023",
     context: "IDIS 240: Introduction to Industrial Distribution · Texas A&M University",
-    concept: "Explored the benefits and challenges of international trade and globalization, including the roles of foreign policy, currency exchange, tariffs, and inflation, and globalization’s effects on culture, technology, and innovation, as well as risks such as geopolitical instability.",
-    did: "Trade was weighed on both sides: expanding markets and a growing economy against foreign policy tensions, managing multiple locations, currency swings, tariffs, and payroll and compliance across countries. Globalization brings access to new cultures, faster spread of technology, and lower prices, but costly overseas expansion. Proposed solutions were diversification and culturalization, pricing and payroll strategies, and diplomacy. Lesson: global growth works when strategy is adjusted to the specific issues of each market. Sophia served as the team's Marketing Manager.",
+    concept: "Explored the benefits and challenges of international trade and globalization, including the roles of foreign policy, currency exchange, tariffs, and inflation, and globalization’s effects on culture, technology, and innovation, as well as risks such as geopolitical instability. Proposed solutions included diversification and culturalization, pricing and payroll strategies, and diplomacy. Sophia served as the team’s Marketing Manager.",
     skills: "Research, analysis, teamwork, presenting",
     link: "International-Trade-Globalization.pdf", linkLabel: "View presentation (PDF)"
   }
@@ -312,7 +306,6 @@ function renderPresentations(root) {
     <h3>${esc(p.title)}</h3>
     <div class="p-ctx">${esc(p.context)}</div>
     <p class="p-row"><b>Overall concept:</b> ${esc(p.concept)}</p>
-    <p class="p-row"><b>What was done &amp; learned:</b> ${esc(p.did)}</p>
     ${p.presented ? `<p class="p-row p-presented"><b>🎤 Presented at:</b> ${esc(p.presented)}</p>` : ""}
     ${p.skills ? `<div class="tl-skills"><strong>Skills:</strong> ${esc(p.skills)}</div>` : ""}
     <div class="p-actions">${p.link ? `<a class="pbtn" href="${esc(p.link)}" target="_blank" rel="noopener">📄 ${esc(p.linkLabel || "View presentation")}</a>` : (p.placeholder ? `<span class="pbtn soon">⏳ ${esc(p.placeholder)}</span>` : "")}${(p.extra || []).map(e => `<a class="pbtn alt" href="${esc(e.url)}" target="_blank" rel="noopener">🔗 ${esc(e.label)}</a>`).join("")}</div>
